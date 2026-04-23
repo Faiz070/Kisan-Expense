@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#f59e0b" stroke="#d97706" stroke-width="3"/>
+  
+  <!-- Sky gradient effect -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87ceeb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0f2fe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="fieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16a34a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Upper half - sky -->
+  <rect x="5" y="5" width="190" height="95" fill="url(#skyGradient)" rx="90"/>
+  
+  <!-- Lower half - field -->
+  <rect x="5" y="100" width="190" height="90" fill="url(#fieldGradient)" rx="90"/>
+  
+  <!-- Sun -->
+  <circle cx="160" cy="30" r="15" fill="#fbbf24"/>
+  
+  <!-- Farmer head -->
+  <circle cx="100" cy="55" r="12" fill="#d4a574"/>
+  
+  <!-- Farmer turban/hat -->
+  <ellipse cx="100" cy="42" rx="14" ry="8" fill="#ef4444"/>
+  <path d="M 88 42 Q 86 35 100 32 Q 114 35 112 42" fill="#f87171"/>
+  
+  <!-- Farmer body -->
+  <rect x="94" y="68" width="12" height="20" fill="#8b5a2b" rx="2"/>
+  
+  <!-- Farmer arms -->
+  <line x1="94" y1="75" x2="70" y2="85" stroke="#d4a574" stroke-width="3" stroke-linecap="round"/>
+  <line x1="106" y1="75" x2="130" y2="85" stroke="#d4a574" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Plow in hand -->
+  <line x1="130" y1="85" x2="145" y2="95" stroke="#666" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 145 95 L 148 92 L 150 100 Z" fill="#666"/>
+  
+  <!-- Legs -->
+  <line x1="97" y1="88" x2="94" y2="105" stroke="#8b5a2b" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="103" y1="88" x2="106" y2="105" stroke="#8b5a2b" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Crops/wheat behind farmer -->
+  <g fill="#fbbf24" opacity="0.8">
+    <path d="M 50 90 Q 52 75 50 60" stroke="#d97706" stroke-width="1.5" fill="none"/>
+    <circle cx="48" cy="58" r="2" fill="#d97706"/>
+    <circle cx="50" cy="58" r="2" fill="#d97706"/>
+    <circle cx="52" cy="58" r="2" fill="#d97706"/>
+    
+    <path d="M 70 95 Q 72 78 70 65" stroke="#d97706" stroke-width="1.5" fill="none"/>
+    <circle cx="68" cy="63" r="2" fill="#d97706"/>
+    <circle cx="70" cy="63" r="2" fill="#d97706"/>
+    <circle cx="72" cy="63" r="2" fill="#d97706"/>
+  </g>
+  
+  <!-- Field lines -->
+  <line x1="20" y1="120" x2="180" y2="120" stroke="rgba(0,0,0,0.1)" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="20" y1="135" x2="180" y2="135" stroke="rgba(0,0,0,0.1)" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="20" y1="150" x2="180" y2="150" stroke="rgba(0,0,0,0.1)" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="20" y1="165" x2="180" y2="165" stroke="rgba(0,0,0,0.1)" stroke-width="1" stroke-dasharray="5,5"/>
+</svg>

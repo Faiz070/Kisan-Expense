@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KISAN EXPENSE - Smart farm management system for tracking agricultural expenses, crop yields, and profits. Empowering farmers with data-driven insights for better farming decisions.">
+  <meta name="keywords" content="farm management, agriculture, expense tracking, crop yields, farming profits, agricultural technology, farm accounting, kisan, farmer tools">
+  <meta name="author" content="KISAN EXPENSE">
+  <meta name="theme-color" content="#16a34a">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KISAN EXPENSE — Smart Farm Management System">
+  <meta property="og:description" content="Track farming expenses, monitor yields, and maximize profits with our comprehensive farm management system.">
+  <meta property="og:image" content="/assets/kisan.jpg">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KISAN EXPENSE — Smart Farm Management System">
+  <meta name="twitter:description" content="Track farming expenses, monitor yields, and maximize profits with our comprehensive farm management system.">
+  
+  <title>KISAN EXPENSE — Smart Farm Management & Expense Tracker 🌾</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/assets/kisan.svg">
+  <link rel="alternate icon" href="/assets/kisan.jpg">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body class="bg-gray-50 farm-scrollbar">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md sticky top-0 z-50 border-b-2 border-green-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center space-x-3">
+          <div class="relative">
+            <img src="kisan.jpg" alt="Kisan logo" class="h-12 w-12 rounded-full border-2 border-green-500 shadow-md"/>
+            <div class="absolute -bottom-1 -right-1 text-xl">🌾</div>
+          </div>
+          <div>
+            <div class="text-2xl font-extrabold text-gradient-green">KISAN EXPENSE</div>
+            <div class="text-xs text-gray-600 flex items-center space-x-1">
+              <span>🌱</span>
+              <span>Smart Farm Management</span>
+            </div>
+          </div>
+        </div>
+        <div class="hidden md:flex items-center space-x-4">
+          <button data-route="home" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50 hover:text-primary-600">Home</button>
+          <button data-route="expenses" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50 hover:text-primary-600">Expenses</button>
+          <button data-route="yields" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50 hover:text-primary-600">Yields</button>
+          <button data-route="profit" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50 hover:text-primary-600">Net Profit</button>
+          <button data-route="analytics" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50 hover:text-primary-600">Analytics</button>
+          <button data-route="reports" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50 hover:text-primary-600">Reports</button>
+        </div>
+        <div class="hidden md:flex items-center space-x-2">
+          <button id="signup-btn" class="px-4 py-2 bg-amber-500 text-white rounded-lg font-semibold hover:bg-amber-600 transition-colors">Sign Up</button>
+          <button id="login-btn" class="px-4 py-2 bg-green-600 text-white rounded-lg font-semibold hover:bg-green-700 transition-colors">Login</button>
+          <button id="logout-btn-nav" class="hidden px-4 py-2 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-colors">Logout</button>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100" aria-label="Toggle mobile menu" aria-expanded="false">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4" role="menu" aria-label="Navigation menu">
+        <div class="flex flex-col space-y-2">
+          <button data-route="home" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50">Home</button>
+          <button data-route="expenses" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50">Expenses</button>
+          <button data-route="yields" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50">Yields</button>
+          <button data-route="profit" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50">Net Profit</button>
+          <button data-route="analytics" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50">Analytics</button>
+          <button data-route="reports" class="nav-link px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:bg-primary-50">Reports</button>
+          <button id="mobile-signup-btn" class="px-3 py-2 bg-amber-500 text-white rounded-md text-sm font-medium hover:bg-amber-600 transition-colors">Sign Up</button>
+          <button id="mobile-login-btn" class="px-3 py-2 bg-green-600 text-white rounded-md text-sm font-medium hover:bg-green-700 transition-colors">Login</button>
+          <button id="mobile-logout-btn" class="hidden px-3 py-2 bg-red-600 text-white rounded-md text-sm font-medium hover:bg-red-700 transition-colors">Logout</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- Main Content (placeholder) -->
+  <main id="app" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Views will mount here -->
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-4 right-4 hidden z-50" role="alert" aria-live="polite" aria-atomic="true">
+    <div class="bg-gray-800 text-white px-6 py-3 rounded-lg shadow-lg flex items-center space-x-3">
+      <span id="toast-message"></span>
+      <button id="toast-close" class="text-white hover:text-gray-300" aria-label="Close notification">×</button>
+    </div>
+  </div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
+

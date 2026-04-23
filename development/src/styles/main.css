@@ -1,0 +1,263 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+    font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 40%);
+    position: relative;
+  }
+
+  /* Subtle agriculture-themed background pattern */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.03;
+    z-index: -1;
+    background-image: 
+      radial-gradient(circle at 20% 50%, rgba(34, 197, 94, 0.3) 0%, transparent 50%),
+      radial-gradient(circle at 80% 80%, rgba(132, 204, 22, 0.3) 0%, transparent 50%),
+      radial-gradient(circle at 40% 20%, rgba(22, 163, 74, 0.2) 0%, transparent 50%);
+    pointer-events: none;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-md font-medium transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-800 hover:bg-gray-300 focus:ring-gray-500;
+  }
+
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+  }
+
+  .btn-success {
+    @apply bg-green-600 text-white hover:bg-green-700 focus:ring-green-500;
+  }
+
+  .input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-gray-700 mb-1;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-md p-6;
+  }
+
+  .hero-callout {
+    @apply p-6 rounded-lg bg-gradient-to-r from-emerald-50 to-white border-l-4 border-emerald-200;
+  }
+
+  .nav-link.active {
+    @apply bg-primary-50 text-primary-600;
+  }
+
+  .table {
+    @apply min-w-full divide-y divide-gray-200;
+  }
+
+  .table thead {
+    @apply bg-gray-50;
+  }
+
+  .table th {
+    @apply px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider;
+  }
+
+  .table td {
+    @apply px-6 py-4 whitespace-nowrap text-sm text-gray-900;
+  }
+
+  .table tbody tr {
+    @apply hover:bg-gray-50;
+  }
+}
+
+/* Agriculture theme accents */
+@layer components {
+  .farm-hero {
+    @apply bg-gradient-to-r from-green-50 to-white relative overflow-hidden;
+  }
+
+  .farm-hero::before {
+    content: '🌾';
+    position: absolute;
+    font-size: 15rem;
+    opacity: 0.05;
+    right: -3rem;
+    top: -3rem;
+    pointer-events: none;
+  }
+
+  .farm-hero .hero-image img {
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 40px rgba(22, 163, 74, 0.2);
+  }
+
+  /* Override primary button to a farm-friendly green */
+  .btn-primary {
+    @apply bg-green-600 text-white hover:bg-green-700 focus:ring-green-500 shadow-md hover:shadow-lg transition-all duration-200;
+  }
+
+  .btn-success {
+    @apply bg-amber-500 text-white hover:bg-amber-600 focus:ring-amber-400 shadow-md hover:shadow-lg transition-all duration-200;
+  }
+
+  /* Enhanced card with natural feel */
+  .card {
+    @apply bg-white rounded-lg shadow-sm p-6 border border-green-50 hover:shadow-md transition-shadow duration-200;
+  }
+
+  /* Agriculture-themed decorative elements */
+  .leaf-decoration {
+    position: relative;
+  }
+
+  .leaf-decoration::before {
+    content: '🍃';
+    position: absolute;
+    font-size: 2rem;
+    opacity: 0.1;
+    top: -1rem;
+    left: -1rem;
+  }
+
+  /* Harvest-themed gradient backgrounds */
+  .harvest-gradient {
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 50%, #fcd34d 100%);
+  }
+
+  .growth-gradient {
+    background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 50%, #6ee7b7 100%);
+  }
+
+  .soil-gradient {
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 50%, #d97706 100%);
+  }
+
+  /* Farm-themed hover effects */
+  .farm-card-hover {
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-xl;
+  }
+
+  /* Seasonal color accents */
+  .spring-accent {
+    @apply border-l-4 border-pink-400;
+  }
+
+  .summer-accent {
+    @apply border-l-4 border-yellow-400;
+  }
+
+  .autumn-accent {
+    @apply border-l-4 border-orange-400;
+  }
+
+  .winter-accent {
+    @apply border-l-4 border-blue-400;
+  }
+
+  /* Agriculture info boxes */
+  .agri-info-box {
+    @apply bg-gradient-to-br from-green-50 to-emerald-50 border-2 border-green-200 rounded-xl p-6 shadow-sm;
+  }
+
+  /* Crop type badges */
+  .crop-badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-green-800 border border-green-200;
+  }
+
+  /* Farm statistics cards */
+  .stat-card {
+    @apply bg-white rounded-xl shadow-lg p-6 border-l-4 hover:shadow-xl transition-all duration-200;
+  }
+
+  /* Animated plant growth effect */
+  @keyframes grow {
+    0% {
+      transform: scale(0.95);
+      opacity: 0.8;
+    }
+    50% {
+      transform: scale(1.02);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  .plant-grow-animation {
+    animation: grow 0.5s ease-out;
+  }
+
+  /* Subtle leaf pattern for backgrounds */
+  .leaf-pattern {
+    background-image: 
+      repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(34, 197, 94, 0.03) 35px, rgba(34, 197, 94, 0.03) 70px);
+  }
+
+  /* Farm-themed scrollbar (for webkit browsers) */
+  .farm-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .farm-scrollbar::-webkit-scrollbar-track {
+    background: #f0fdf4;
+  }
+
+  .farm-scrollbar::-webkit-scrollbar-thumb {
+    background: #86efac;
+    border-radius: 4px;
+  }
+
+  .farm-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #4ade80;
+  }
+}
+
+/* Custom animations for agriculture theme */
+@layer utilities {
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  /* Text gradient for headings */
+  .text-gradient-green {
+    background: linear-gradient(135deg, #15803d 0%, #22c55e 50%, #4ade80 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
